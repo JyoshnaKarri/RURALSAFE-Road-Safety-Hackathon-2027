@@ -1,0 +1,7 @@
+Item_No,Subsystem,Component_Name,Technical_Specification,Qty,Est_Cost_Min_INR,Est_Cost_Max_INR
+1,Controller,ESP32 DevKit V1,Dual-core 240MHz Wi-Fi/BLE MCU with UART/SPI,1,500,900
+2,Sensing,24GHz Doppler Radar Module,HLK-LD2415H / CDM324 Speed Radar (UART/IF),1,1500,4000
+3,Warning,Outdoor LED Matrix & Beacon,High-brightness P10 LED panel + 12V Amber Strobe,1,1200,2500
+4,Power,Solar & Battery Kit,20W Poly Solar Panel + 10A Controller + 12V 7Ah Battery,1,2000,3500
+5,Mechanics,Enclosure & Mounting,IP65 Weatherproof Box + 2.5m Galvanized Pole + Wiring,1,1000,2000
+Total,,,,,6200,12900

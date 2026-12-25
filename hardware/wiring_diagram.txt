@@ -1,0 +1,35 @@
+================================================================================
+RURALSAFE - HARDWARE ARCHITECTURE & ESP32 PINOUT DIAGRAM
+Team CLONES | Road Safety Hackathon 2027 (IIT Madras)
+================================================================================
+
+[POWER SUBSYSTEM]
+  20W Solar Panel (18V) ---> [PWM/MPPT Charge Controller] ---> [12V 7Ah LiFePO4 Battery]
+                                         |
+                     +-------------------+-------------------+
+
+                     | (12V Direct)                          | (Buck Converter: 12V -> 5V/3A)
+                     v                                       v
+           [12V Amber LED Beacon]                   [ESP32 DevKit V1 & Radar]
+
+[ESP32 PIN CONNECTIONS]
+  +-----------------------+------------------+----------------------------------+
+
+  | Component             | Component Pin    | ESP32 GPIO Pin                   |
+  +-----------------------+------------------+----------------------------------+
+
+  | 24GHz Doppler Radar   | VCC / GND        | 5V / GND                         |
+  | 24GHz Doppler Radar   | TX               | GPIO 16 (UART2 RX)               |
+  | 24GHz Doppler Radar   | RX               | GPIO 17 (UART2 TX)               |
+  +-----------------------+------------------+----------------------------------+
+
+  | Outdoor LED Matrix    | DIN (Data)       | GPIO 23 (MOSI)                   |
+  | Outdoor LED Matrix    | CLK (Clock)      | GPIO 18 (SCK)                    |
+  | Outdoor LED Matrix    | CS (Chip Select) | GPIO 5                           |
+  +-----------------------+------------------+----------------------------------+
+
+  | Amber Beacon MOSFET   | Gate Signal      | GPIO 25 (PWM / Digital Out)      |
+  | Ambient Light Sensor  | Analog Out       | GPIO 34 (ADC1 - Night Dimming)   |
+  | MicroSD Logger (Opt)  | MISO/MOSI/SCK/CS | GPIO 19 / 23 / 18 / 4            |
+  +-----------------------+------------------+----------------------------------+
+================================================================================
