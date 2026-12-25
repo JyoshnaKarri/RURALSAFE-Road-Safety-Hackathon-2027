@@ -44,7 +44,7 @@ Operates in a real-time **Sense -> Filter -> Decide -> Warn** loop without mobil
 
 ## 7. Demo and Pitch Links
 * **Demo Video (<= 2 Mins):** `[INSERT GOOGLE DRIVE VIEW LINK HERE]`
-* **Pitch Deck (10 Slides):** `[INSERT GOOGLE DRIVE VIEW LINK HERE]`
+* **Pitch Deck (10 Slides):** `https://docs.google.com/presentation/d/1OdRfXEWzVQMI5_yGjZ4P1u2ASwd5nokZ/edit?usp=drive_link&ouid=100143600944916803390&rtpof=true&sd=true `
 
 ## 8. Team Contributions
 * **Jyoshna Karri** – *Embedded & Sensor Lead:* Doppler radar interfacing, speed filtering algorithm, ESP32 firmware, and bench testing.
